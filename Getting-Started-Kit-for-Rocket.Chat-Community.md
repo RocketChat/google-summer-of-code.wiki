@@ -10,8 +10,10 @@ Before posting questions, please check the essentials:
 - We don’t assign contributors to PRs, so please avoid asking for assignment.
 - We’re improving contribution guides and issue tagging. It will take a bit of time, but work is in progress.
 
-. [Deployment basics](https://developer.rocket.chat/v1/docs/server-environment-setup)
-. [Developer Docs](https://developer.rocket.chat)
-. [General Docs](https://docs.rocket.chat)
-. [Main Repo](https://github.com/RocketChat/Rocket.Chat)
-. [Feature Requests](https://github.com/RocketChat/feature-requests)
+Essential MUST READS
+
+- [Deployment basics](https://developer.rocket.chat/v1/docs/server-environment-setup)
+- [Developer Docs](https://developer.rocket.chat)
+- [General Docs](https://docs.rocket.chat)
+- [Main Repo](https://github.com/RocketChat/Rocket.Chat)
+- [Feature Requests](https://github.com/RocketChat/feature-requests)
