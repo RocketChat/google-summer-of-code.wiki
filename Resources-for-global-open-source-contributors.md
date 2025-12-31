@@ -6,4 +6,4 @@ Anyways, several of our community members have put together some really good res
 
 [Getting Started Kit for New Rocket.Chat Community Members - Gabriel Casals](https://github.com/RocketChat/google-summer-of-code/wiki/Getting-Started-Kit-for-Rocket.Chat-Community)
 
-[New Rocket.Chat Developers MUST READ - John Crisp aka reetp](https://gist.github.com/reetp/b0ba4e3d0ea2ff48ca9da00a5a647d42#github)
+[New Rocket.Chat Developers MUST READ - John Crisp aka reetp](https://gist.github.com/reetp/b0ba4e3d0ea2ff48ca9da00a5a647d42#developers)
