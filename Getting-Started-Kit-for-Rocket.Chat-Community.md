@@ -1,7 +1,7 @@
 
 Before posting questions, please check the essentials:
 - Read the pinned messages and announcements in [our welcome channel](https://open.rocket.chat/channel/opensource2026). Many common questions are already covered there.
-- Check [Essential MUST READS](#Essential MUST READS) below that will get you started. 
+- Check [Essential MUST READS](https://github.com/RocketChat/google-summer-of-code/wiki/Getting-Started-Kit-for-Rocket.Chat-Community#essential-must-reads) below that will get you started. 
 - Documentation first -- Most answers you’re looking for are already there.
 - When asking a question -- It significantly increases the chances of receiving help
 . Be specific
