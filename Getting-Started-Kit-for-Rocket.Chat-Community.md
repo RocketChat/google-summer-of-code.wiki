@@ -9,6 +9,7 @@ Before posting questions, please check the essentials:
 - No need to tag people.
 - We don’t assign contributors to PRs, so please avoid asking for assignment.
 - We’re improving contribution guides and issue tagging. It will take a bit of time, but work is in progress.
+- DO join our informal tea time EVERY FRIDAY - meeting your community face-to-face; others are much more likely to help you !
 
 ### Essential MUST READS
 
