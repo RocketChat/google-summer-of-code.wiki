@@ -4,4 +4,4 @@ Well, it turns out the answer is not as simple as Step 1 - 2  - 3.  And really d
 
 Anyways, several of our community members have put together some really good resources that may be applicable in your situation.   Please check them out.
 
-[Getting Started Kit for New Rocket.Chat Community Members](https://github.com/RocketChat/google-summer-of-code/wiki/Getting-Started-Kit-for-Rocket.Chat-Community)
+[Getting Started Kit for New Rocket.Chat Community Members - Gabriel Casals](https://github.com/RocketChat/google-summer-of-code/wiki/Getting-Started-Kit-for-Rocket.Chat-Community)
