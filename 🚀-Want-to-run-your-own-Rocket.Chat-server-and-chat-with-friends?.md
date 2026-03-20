@@ -1,3 +1,5 @@
+By  **Devansh Kansagra**
+
 Ever wondered what it’s like to run your **own secured chat platform** instead of using someone else’s?  
 Good news 🌟, it’s actually much easier than you might think 😄
 
